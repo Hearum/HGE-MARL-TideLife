@@ -1,0 +1,27 @@
+{
+  "complete": false,
+  "jobs": 30,
+  "missing": [
+    "legacy-fixed-test"
+  ],
+  "stopped": [
+    "legacy-s0",
+    "legacy-s1",
+    "legacy-s2"
+  ],
+  "primary_complete": true,
+  "training_jobs": 15,
+  "byte_matches": 9,
+  "unique_groups": 127,
+  "checked_evaluation_rows": 435200,
+  "gpus": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ]
+}

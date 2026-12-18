@@ -1,0 +1,221 @@
+{
+  "3s5z-s0": {
+    "source": "original/smax_hge/runs/smax_v1/logs/3s5z_hge_marl.log",
+    "steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "changed_fields": [],
+    "wins": [
+      18.9,
+      51.4,
+      99.6,
+      99.8,
+      100.0,
+      100.0,
+      99.8,
+      99.8,
+      100.0,
+      99.8
+    ]
+  },
+  "3s5z-s1": {
+    "source": "original/smax_hge/runs/smax_v1_parallel/logs/3s5z_hge_s1.log",
+    "steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "changed_fields": [],
+    "wins": [
+      8.6,
+      74.2,
+      95.1,
+      100.0,
+      99.8,
+      100.0,
+      100.0,
+      99.8,
+      100.0,
+      100.0
+    ]
+  },
+  "3s5z-s2": {
+    "source": "original/smax_hge/runs/smax_v1_parallel/logs/3s5z_hge_s2.log",
+    "steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "changed_fields": [],
+    "wins": [
+      34.4,
+      96.3,
+      95.3,
+      100.0,
+      99.8,
+      100.0,
+      99.6,
+      100.0,
+      100.0,
+      100.0
+    ]
+  },
+  "smacv2-s0": {
+    "source": "original/smax_hge/runs/smax_v1/logs/smacv2_10_hge_marl.log",
+    "steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "changed_fields": [],
+    "wins": [
+      41.6,
+      64.1,
+      75.2,
+      80.1,
+      82.6,
+      85.0,
+      82.6,
+      89.6,
+      90.6,
+      92.2
+    ]
+  },
+  "smacv2-s1": {
+    "source": "original/smax_hge/runs/smax_v1_parallel/logs/smacv2_10_hge_s1.log",
+    "steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "changed_fields": [],
+    "wins": [
+      52.9,
+      52.7,
+      60.2,
+      74.2,
+      77.5,
+      83.2,
+      81.8,
+      84.4,
+      85.5,
+      87.3
+    ]
+  },
+  "smacv2-s2": {
+    "source": "original/smax_hge/runs/smax_v1_parallel/logs/smacv2_10_hge_s2.log",
+    "steps": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000
+    ],
+    "changed_fields": [],
+    "wins": [
+      54.5,
+      58.6,
+      65.6,
+      73.6,
+      78.7,
+      86.7,
+      86.9,
+      89.3,
+      87.9,
+      88.3
+    ]
+  },
+  "hanabi-s0": {
+    "source": "original/hanabi_hge/runs/hanabi4p_v1/logs/hge_marl.log",
+    "steps": [
+      150,
+      300,
+      450,
+      600,
+      750,
+      900,
+      1050,
+      1200
+    ],
+    "changed_fields": [
+      "EVAL",
+      "bomb"
+    ]
+  },
+  "hanabi-s1": {
+    "source": "original/hanabi_hge/runs/hanabi4p_v1/logs/hge_marl.log",
+    "steps": [
+      150,
+      300,
+      450,
+      600,
+      750,
+      900,
+      1050,
+      1200
+    ],
+    "changed_fields": [
+      "EVAL",
+      "bomb"
+    ]
+  },
+  "hanabi-s2": {
+    "source": "original/hanabi_hge/runs/hanabi4p_v1/logs/hge_marl.log",
+    "steps": [
+      150,
+      300,
+      450,
+      600,
+      750,
+      900,
+      1050,
+      1200
+    ],
+    "changed_fields": [
+      "EVAL",
+      "bomb"
+    ]
+  }
+}

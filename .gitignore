@@ -1,0 +1,34 @@
+# macOS and editors
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime environments and newly generated runs (preserve archived evidence)
+jax-env/
+.public/
+/runs/
+/logs/
+/tidelife/runs/
+/tidelife/logs/
+*.log
+
+# Model checkpoints and compiled artifacts
+*.pt
+*.pth
+*.pkl
+*.ckpt
+*.safetensors
+*.so
+*.npy
+*.npz
+
+# Large serialized policies; hashes and aggregate metrics remain tracked
+tidelife/results/**/actors.json
+tidelife/results/**/students.json

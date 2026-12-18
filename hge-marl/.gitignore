@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+*.so
+*.ckpt
+*.safetensors
+.public/
+.DS_Store
+*.npz

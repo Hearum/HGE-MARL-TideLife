@@ -1,0 +1,1 @@
+/home/shm/experiments/hge-marl-1216/jax-env/bin/python -Bu repro/eval_jax.py 3s5z_vs_3s6z 

@@ -1,0 +1,140 @@
+[
+  {
+    "arm": "coma",
+    "seed_idx": 0,
+    "final": {
+      "step": 350,
+      "score": 11.64,
+      "clr": 0.0
+    },
+    "curve": [
+      {
+        "step": 50,
+        "score": 11.09,
+        "clr": 0.0
+      },
+      {
+        "step": 100,
+        "score": 11.14,
+        "clr": 0.0
+      },
+      {
+        "step": 150,
+        "score": 10.37,
+        "clr": 0.0
+      },
+      {
+        "step": 200,
+        "score": 11.45,
+        "clr": 0.0
+      },
+      {
+        "step": 250,
+        "score": 11.47,
+        "clr": 0.0
+      },
+      {
+        "step": 300,
+        "score": 11.16,
+        "clr": 0.0
+      },
+      {
+        "step": 350,
+        "score": 11.64,
+        "clr": 0.0
+      }
+    ]
+  },
+  {
+    "arm": "coma",
+    "seed_idx": 1,
+    "final": {
+      "step": 350,
+      "score": 12.02,
+      "clr": 0.0
+    },
+    "curve": [
+      {
+        "step": 50,
+        "score": 11.14,
+        "clr": 0.0
+      },
+      {
+        "step": 100,
+        "score": 10.33,
+        "clr": 0.0
+      },
+      {
+        "step": 150,
+        "score": 10.88,
+        "clr": 0.0
+      },
+      {
+        "step": 200,
+        "score": 10.87,
+        "clr": 0.0
+      },
+      {
+        "step": 250,
+        "score": 10.77,
+        "clr": 0.0
+      },
+      {
+        "step": 300,
+        "score": 11.04,
+        "clr": 0.0
+      },
+      {
+        "step": 350,
+        "score": 12.02,
+        "clr": 0.0
+      }
+    ]
+  },
+  {
+    "arm": "coma",
+    "seed_idx": 2,
+    "final": {
+      "step": 350,
+      "score": 11.02,
+      "clr": 0.0
+    },
+    "curve": [
+      {
+        "step": 50,
+        "score": 10.08,
+        "clr": 0.0
+      },
+      {
+        "step": 100,
+        "score": 9.69,
+        "clr": 0.0
+      },
+      {
+        "step": 150,
+        "score": 10.52,
+        "clr": 0.0
+      },
+      {
+        "step": 200,
+        "score": 10.42,
+        "clr": 0.0
+      },
+      {
+        "step": 250,
+        "score": 10.86,
+        "clr": 0.0
+      },
+      {
+        "step": 300,
+        "score": 10.91,
+        "clr": 0.0
+      },
+      {
+        "step": 350,
+        "score": 11.02,
+        "clr": 0.0
+      }
+    ]
+  }
+]

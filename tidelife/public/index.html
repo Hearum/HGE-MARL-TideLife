@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>潮生 · 人工生命观测站</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header><div class="shell mast">
+  <div class="brand"><img src="/mark.svg" alt=""><b>潮生</b><span>TIDELIFE</span></div>
+  <nav><button data-tab="o" class="sel"><i data-icon="scope"></i>生态观测</button><button data-tab="h"><i data-icon="chart"></i>Ours 对照</button><button data-tab="r">单目标</button><button data-tab="x"><i data-icon="pulse"></i>五族实验</button><button data-tab="g"><i data-icon="book"></i>机制手册</button></nav>
+  <div class="right"><span class="activity" id="status">模拟中</span><button class="border" id="new"><i data-icon="tune"></i>新建世界</button></div>
+</div></header>
+<main class="shell">
+<section id="o" class="tab">
+  <div class="intro">
+    <div><div class="over" id="over">珊瑚浅海</div><h1 id="title">六族共栖</h1></div>
+    <div id="meters"></div>
+    <div class="controls">
+      <div class="strip"><button id="play" title="暂停或继续（空格）" aria-label="暂停或继续"></button><button id="step" title="向前一步" aria-label="向前一步"><i data-icon="step"></i></button><span class="bar"></span><button data-speed="1" class="sel">1×</button><button data-speed="4">4×</button><button data-speed="16">16×</button></div>
+      <button class="border" id="drought" title="接下来 120 步，资源再生率降至 28%"><i data-icon="sun"></i>干旱</button>
+      <button class="border icon" id="reset" title="从第 0 步重新开始" aria-label="从第 0 步重新开始"><i data-icon="reset"></i></button>
+    </div>
+  </div>
+  <div class="work">
+    <div class="west">
+      <div class="water panel" id="water">
+        <canvas id="atlas" aria-label="各族共享的潮海，点击个体查看谱系，拖动平移，滚轮缩放"></canvas>
+        <div class="waterTop">
+          <div class="chip" id="season"></div>
+          <div class="strip glass" id="layers"><button data-layer="0" class="sel">物种</button><button data-layer="1">族群</button><button data-layer="2">关系</button></div>
+        </div>
+        <div class="compass">N<span></span>＋</div>
+        <div class="zoom"><button id="plus" title="放大" aria-label="放大"><i data-icon="plus"></i></button><button id="minus" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button><button id="fit" title="全图" aria-label="全图"><i data-icon="fit"></i></button></div>
+        <div id="hover" hidden></div>
+        <div class="waterBottom"><div class="mapKey" id="mapKey"></div><span id="scale"></span></div>
+      </div>
+      <article class="panel history">
+        <div class="heading"><h2>种群潮汐</h2><div class="strip small" id="series"><button data-series="0" class="sel">物种</button><button data-series="1">族群</button></div><span id="window" class="muted"></span></div>
+        <div class="chart"><canvas id="trend"></canvas><div id="tip" hidden></div></div>
+        <div id="legend"></div>
+      </article>
+    </div>
+    <aside>
+      <article class="panel group" id="group">
+        <div class="heading"><h2>族群存续</h2><span class="muted">每族初始 520 只</span></div>
+        <div id="activeBrain"></div><div id="table"></div>
+        <div id="groupnote"></div>
+        <button class="link" id="toX">查看 32 组种子对照<i data-icon="arrow"></i></button>
+      </article>
+      <article class="panel" id="inspect" hidden></article>
+      <article class="panel relations">
+        <div class="heading"><h2>共栖关系</h2><span id="sym" class="muted"></span></div>
+        <div id="rel"></div>
+      </article>
+      <article class="panel ledger">
+        <div class="heading"><h2>生态事件</h2><span class="muted" id="ledgerTime"></span></div>
+        <div id="counts"></div>
+      </article>
+    </aside>
+  </div>
+  <footer><span>点选生物查看个体 · 选族高亮 · 滚轮缩放 · 空格暂停</span><button id="save"><i data-icon="export"></i>导出本局记录</button></footer>
+</section>
+<section id="h" class="tab" hidden>
+  <div class="pageTitle"><div class="over">HGE-MARL　/　OURS</div><h1 id="hTitle"></h1><p id="hSub"></p></div>
+  <div class="rlbar hbar">
+    <div class="strip"><button data-hmode="team">固定小队</button><button data-hmode="open">开放生态</button></div>
+    <div class="strip"><button data-cap="4">4 人</button><button data-cap="8">8 人</button></div>
+    <div class="strip" id="hPick"><button data-pick="normal">取最高分</button><button data-pick="sample">按概率采样</button></div>
+    <div class="strip" id="hWaters" hidden></div>
+    <button class="border" id="hTry" hidden><i data-icon="play"></i>试跑生态</button>
+  </div>
+  <div id="hResult"></div>
+  <article class="panel replay" id="replay">
+    <div class="heading"><h2>同一局的分食记录</h2><select id="replayArm" aria-label="回放模型"></select><span class="muted">复核组 · 训练种子 523 · 第一个测试世界</span></div>
+    <div id="fishTeam"></div>
+    <div class="scrubber"><button id="prevT" class="border" aria-label="上一步">−</button><input type="range" id="teamT" min="1" max="24" value="2" aria-label="选择潮次"><button id="nextT" class="border" aria-label="下一步">＋</button><b id="tideNo"></b></div>
+    <p class="note" id="teamEvent"></p>
+  </article>
+  <div id="hExtra"></div>
+  <div class="downloads"><a href="/HGE.md" target="_blank">实验说明 ↗</a><a download href="/results/reef/worlds.csv">生态逐局 CSV</a><a download href="/results/reef/learning.csv">生态训练 CSV</a><a download href="/results/shoal/worlds.csv">小队逐局 CSV</a><a download href="/results/shoal-check/worlds.csv">独立复核 CSV</a></div>
+</section>
+<section id="r" class="tab" hidden>
+  <div class="pageTitle"><div class="over">第六族　/　1,440 个主测试世界 + 384 个干预世界</div><h1>学会求助之后，它会帮助谁？</h1><p>五族保持原有规则。只更换第六族的控制策略，每次从同样的 520 只个体出发，观察十个模拟年。</p></div>
+  <div class="rlbar"><div class="strip" id="rlEnv"></div><button class="border" id="try"><i data-icon="play"></i>选择模型试跑</button></div>
+  <div id="rlResult"></div>
+  <div class="downloads"><span>六族实验</span><a download href="/results/six/worlds.csv">逐世界 CSV</a><a download href="/results/six/learning.csv">训练记录 CSV</a><a href="/SIX.md" target="_blank">方法与复核 ↗</a></div>
+</section>
+<section id="x" class="tab" hidden>
+  <div class="pageTitle"><div class="over">配对实验　/　896 个主实验世界 + 128 个追加世界</div><h1>合作在什么环境下有用？</h1><p>32 组相同开局，比较族群共存和全体采用同一策略时的结果。切换水域，对照预警与食物供给的影响。</p></div>
+  <div id="env" class="strip"></div>
+  <div id="results"></div>
+  <div class="downloads"><span>下载原始记录</span><a download href="/results/worlds.csv">世界汇总 CSV</a><a download href="/results/clans.csv">族群明细 CSV</a><a download href="/results/seasons.csv">分季数量 CSV</a><a download href="/results/focal.csv">单族干预 CSV</a></div>
+</section>
+<section id="g" class="tab" hidden>
+  <div class="pageTitle"><div class="over">田野笔记　/　01</div><h1>一片没有固定队友的海</h1><p>这是人工生命实验。海里的每个个体都要靠自己的能量活下去。两种藻类随季节再生，所有居民都在一张有边界回绕的地图上移动。</p></div>
+  <div class="guide">
+    <article class="panel"><h2>第六族 · 神经策略</h2><p>默认在原世界追加 290 只绒鳍、230 只蓝梭和 260 只共栖体。神经网络在附近候选位置间选择，决定是否保留共栖体、是否求助和是否支援。它能看到同族标记及与对方最后一次互助的方向，无法查看对方的行为规则。</p><p>「Ours 对照」分开放生态和固定小队。开放生态分成九片水域，每次可从至多三或七个请求里选一个，也可以拒绝。固定小队的成员同时决定分食，按全队存活计分。旧版「单目标」仍可一次处理一个请求，在「新建世界」中可单独改写旧版互助规则。选择五族共栖可以回到旧实验。</p></article>
+    <article class="panel"><h2>个人收益与同族收益</h2><p>A2C、IPPO、MAPPO 的训练目标包含自己的生存、能量和繁殖。双人回报版本在遇到同族求助者时，将对方此后的收益加入施助决策的训练目标。给与不给都按同一目标结算。</p><p>该目标明确包含同族偏好。族群数量、首批存活时间、施助比例都来自实际运行。单次运行可能偏离跨种子的均值。</p></article>
+    <article class="panel"><h2>食物网</h2><div id="creatures"></div><p>移动、护甲和代谢都要消耗能量。年满 24 步且能量达到 16 才能繁殖，亲代付出 0.65 后和子代平分剩余能量。死亡会留下可被回收的残余。灭绝后不再补种。</p></article>
+    <article class="panel"><h2>五种固定互助策略</h2><div id="strategy"></div><p>附近有人能量低于 4 时，分食者付出 0.90，对方得到 0.81。预警者每次消耗 0.12，在清水中使一次被捕概率降到原来的 36%，浑水中无效。每个个体每步至多提供一次服务。</p></article>
+    <article class="panel"><h2>互利还是寄生？</h2><p>食藻者可以携带一只微小的共栖体。宿主支付维持费，共栖体保留一部分能量，将另一部分投入光能转换。回报随地点、季节和遗传性状变化。</p><p>以最近一个已结算步的净能量记账。双方获益是互利，宿主损失而共栖体获益是寄生。其余包括新附着和共栖体本身亏损。这个定义只描述短期交换。</p><p>每六步，宿主根据上一段收益的正负，在维持、解除、额外投入之间选择。个体在一生中更新自己的动作价值。共栖体对额外投入的响应可以为正或负。</p></article>
+    <article class="panel"><h2>哪些东西会演化？</h2><p>速度、护甲、接纳倾向、共栖体的投入和响应都可遗传变异。绒鳍、赤鳐和砂星直接复制，蓝梭从邻近同类重组性状。共栖体随新宿主传递或迁往附近的空宿主。</p><p>原五族的标签和互助规则沿繁殖亲本继承，个体学习用于共栖决策。第六族在模拟前用强化学习训练，观察时冻结策略，遗传性状继续选择和变异。</p><p>每年 360 步。观测页默认先演化 90 步。每秒 3 步为 1×。切换页面后演化暂停，回到观测继续。重开后可以从第 0 步观察。</p><a href="/README.md" target="_blank">设计、参数和实验方法 ↗</a></article>
+  </div>
+</section>
+</main>
+<dialog id="setup"><form id="settings"><div class="heading"><h2>新建世界</h2><button type="button" id="cancel" aria-label="取消"><i data-icon="close"></i></button></div>
+  <label>世界种子<input id="seed" type="number" min="0" max="2147483647" required></label>
+  <label>水域条件<select id="climate"></select></label><label>食藻者策略<select id="policy"></select></label>
+  <div id="sixControls"><div class="pair"><label hidden>多人模型<select id="hModel"></select></label><label>第六族模型<select id="model"></select></label><label>训练种子<select id="train"></select></label></div>
+  <label hidden>每次互动人数上限<select id="players"><option value="8">8 人 · 最多七个请求</option><option value="4">4 人 · 最多三个请求</option></select></label><label>第六族求助与施助<select id="rule"></select></label></div>
+  <div class="pair"><label>性状突变率<input id="mutation" min="0" max="1" type="number" step="0.001" required></label><label>亲代携带概率<input id="vertical" min="0" max="1" step="0.01" type="number" required></label></div>
+  <label class="check"><input id="learning" type="checkbox">规则族宿主从共栖经历中学习</label>
+  <label class="check"><input id="response" type="checkbox">共栖体可响应额外投入</label>
+  <p>新建会替换当前浏览器中的模拟。可先导出记录。</p>
+  <button id="launch" class="primary" type="submit">投放 4,300 个生命</button>
+</form></dialog>
+<script type="module" src="/app.mjs"></script>
+</body></html>

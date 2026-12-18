@@ -1,0 +1,62 @@
+[
+  {
+    "arm": "hge_marl",
+    "seed_idx": 0,
+    "final": {
+      "upd": 1200,
+      "steps_M": 39.32,
+      "eval_score": 17.623,
+      "bomb_pct": 1.6
+    },
+    "curve": [
+      {
+        "upd": 150,
+        "steps_M": 4.92,
+        "eval_score": 5.32,
+        "bomb_pct": 8.2
+      },
+      {
+        "upd": 300,
+        "steps_M": 9.83,
+        "eval_score": 11.737,
+        "bomb_pct": 3.4
+      },
+      {
+        "upd": 450,
+        "steps_M": 14.75,
+        "eval_score": 14.264,
+        "bomb_pct": 2.1
+      },
+      {
+        "upd": 600,
+        "steps_M": 19.66,
+        "eval_score": 15.563,
+        "bomb_pct": 0.4
+      },
+      {
+        "upd": 750,
+        "steps_M": 24.58,
+        "eval_score": 16.142,
+        "bomb_pct": 3.2
+      },
+      {
+        "upd": 900,
+        "steps_M": 29.49,
+        "eval_score": 16.933,
+        "bomb_pct": 0.9
+      },
+      {
+        "upd": 1050,
+        "steps_M": 34.41,
+        "eval_score": 17.379,
+        "bomb_pct": 1.4
+      },
+      {
+        "upd": 1200,
+        "steps_M": 39.32,
+        "eval_score": 17.623,
+        "bomb_pct": 1.6
+      }
+    ]
+  }
+]

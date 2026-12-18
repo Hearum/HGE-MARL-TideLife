@@ -1,0 +1,218 @@
+{
+  "3s5z": [
+    {
+      "seed_idx": 0,
+      "metric": "win_pct",
+      "n": 512,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 1,
+      "metric": "win_pct",
+      "n": 512,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 2,
+      "metric": "win_pct",
+      "n": 512,
+      "changed_scores": 0
+    }
+  ],
+  "smacv2": [
+    {
+      "seed_idx": 0,
+      "metric": "win_pct",
+      "n": 512,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 1,
+      "metric": "win_pct",
+      "n": 512,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 2,
+      "metric": "win_pct",
+      "n": 512,
+      "changed_scores": 0
+    }
+  ],
+  "hanabi": [
+    {
+      "seed_idx": 0,
+      "metric": "sp",
+      "n": 1024,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 0,
+      "metric": "xp",
+      "n": 1024,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 1,
+      "metric": "sp",
+      "n": 1024,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 1,
+      "metric": "xp",
+      "n": 1024,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 2,
+      "metric": "sp",
+      "n": 1024,
+      "changed_scores": 0
+    },
+    {
+      "seed_idx": 2,
+      "metric": "xp",
+      "n": 1024,
+      "changed_scores": 0
+    }
+  ],
+  "same_checkpoint_mode_change": [
+    {
+      "arm": "hge_marl",
+      "seed_idx": 0,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "hge_marl",
+      "seed_idx": 1,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "hge_marl",
+      "seed_idx": 2,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "ippo",
+      "seed_idx": 0,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "ippo",
+      "seed_idx": 1,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "ippo",
+      "seed_idx": 2,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    }
+  ],
+  "same_checkpoint_reset_change": [
+    {
+      "arm": "hge_marl",
+      "seed_idx": 0,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 0,
+      "mean_delta_score": 0.0,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "hge_marl",
+      "seed_idx": 1,
+      "n": 2048,
+      "changed_clear": 919,
+      "changed_score": 2040,
+      "mean_delta_score": 0.22281205304898322,
+      "mean_delta_clear_pp": 2.001953125
+    },
+    {
+      "arm": "hge_marl",
+      "seed_idx": 2,
+      "n": 2048,
+      "changed_clear": 949,
+      "changed_score": 2040,
+      "mean_delta_score": 0.3049181416281499,
+      "mean_delta_clear_pp": 1.806640625
+    },
+    {
+      "arm": "ippo",
+      "seed_idx": 0,
+      "n": 2048,
+      "changed_clear": 1,
+      "changed_score": 8,
+      "mean_delta_score": 0.0009745920542627573,
+      "mean_delta_clear_pp": -0.048828125
+    },
+    {
+      "arm": "ippo",
+      "seed_idx": 1,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 2,
+      "mean_delta_score": -8.496968075633049e-05,
+      "mean_delta_clear_pp": 0.0
+    },
+    {
+      "arm": "ippo",
+      "seed_idx": 2,
+      "n": 2048,
+      "changed_clear": 0,
+      "changed_score": 3,
+      "mean_delta_score": -0.011995167704299092,
+      "mean_delta_clear_pp": 0.0
+    }
+  ],
+  "fixed_ippo_to_hge": [
+    {
+      "seed_idx": 0,
+      "n": 2048,
+      "mean_score_gain": 7.793833051662659,
+      "mean_clear_gain_pp": 17.041015625,
+      "hge_only": 670,
+      "ippo_only": 321
+    },
+    {
+      "seed_idx": 1,
+      "n": 2048,
+      "mean_score_gain": 8.603588449885137,
+      "mean_clear_gain_pp": 19.091796875,
+      "hge_only": 678,
+      "ippo_only": 287
+    },
+    {
+      "seed_idx": 2,
+      "n": 2048,
+      "mean_score_gain": 8.467030699772295,
+      "mean_clear_gain_pp": 16.9921875,
+      "hge_only": 670,
+      "ippo_only": 322
+    }
+  ]
+}

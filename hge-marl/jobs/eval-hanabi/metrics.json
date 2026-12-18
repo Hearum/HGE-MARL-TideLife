@@ -1,0 +1,434 @@
+[
+  {
+    "task": "hanabi",
+    "arm": "hge_marl",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 17.623046875,
+    "aux_mean": 0.015625,
+    "playable_acc": 85.34484116979705
+  },
+  {
+    "task": "hanabi",
+    "arm": "hge_marl",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 17.041015625,
+    "aux_mean": 0.0087890625,
+    "playable_acc": 85.78437490249914
+  },
+  {
+    "task": "hanabi",
+    "arm": "hge_marl",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 17.7509765625,
+    "aux_mean": 0.0146484375,
+    "playable_acc": 85.42270015350773
+  },
+  {
+    "task": "hanabi",
+    "arm": "hge_marl",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 16.83203125,
+    "aux_mean": 0.0224609375,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "hge_marl",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 16.740234375,
+    "aux_mean": 0.0234375,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "hge_marl",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 16.759765625,
+    "aux_mean": 0.02734375,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "mappo",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 12.033203125,
+    "aux_mean": 0.01953125,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "mappo",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 13.4990234375,
+    "aux_mean": 0.0205078125,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "mappo",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 12.6533203125,
+    "aux_mean": 0.0205078125,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "mappo",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 10.27734375,
+    "aux_mean": 0.0791015625,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "mappo",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 10.525390625,
+    "aux_mean": 0.0791015625,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "mappo",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 10.59375,
+    "aux_mean": 0.0693359375,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "ippo_rnn",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 14.48046875,
+    "aux_mean": 0.017578125,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "ippo_rnn",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 13.9189453125,
+    "aux_mean": 0.015625,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "ippo_rnn",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 15.33203125,
+    "aux_mean": 0.0166015625,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "ippo_rnn",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 12.435546875,
+    "aux_mean": 0.08984375,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "ippo_rnn",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 12.4326171875,
+    "aux_mean": 0.087890625,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "ippo_rnn",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 12.7216796875,
+    "aux_mean": 0.080078125,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "liam",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 14.041015625,
+    "aux_mean": 0.0185546875,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "liam",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 13.6201171875,
+    "aux_mean": 0.0283203125,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "liam",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "sp",
+    "value": 13.7568359375,
+    "aux_mean": 0.025390625,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "liam",
+    "seed_idx": 0,
+    "key": 99999,
+    "seats": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 12.33203125,
+    "aux_mean": 0.0654296875,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "liam",
+    "seed_idx": 1,
+    "key": 100000,
+    "seats": [
+      1,
+      2,
+      0,
+      1
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 12.396484375,
+    "aux_mean": 0.060546875,
+    "playable_acc": null
+  },
+  {
+    "task": "hanabi",
+    "arm": "liam",
+    "seed_idx": 2,
+    "key": 100001,
+    "seats": [
+      2,
+      0,
+      1,
+      2
+    ],
+    "n": 1024,
+    "done": 1024,
+    "metric": "xp",
+    "value": 12.494140625,
+    "aux_mean": 0.0576171875,
+    "playable_acc": null
+  }
+]

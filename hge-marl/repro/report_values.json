@@ -1,0 +1,30 @@
+{
+  "3s5z_vs_3s6z": {
+    "liam": {"win_pct": 10.6},
+    "mappo": {"win_pct": 22.3},
+    "ippo_rnn": {"win_pct": 29.0},
+    "hge_marl": {"win_pct": 99.93}
+  },
+  "smacv2_10_units": {
+    "liam": {"win_pct": 22.2},
+    "mappo": {"win_pct": 70.4},
+    "ippo_rnn": {"win_pct": 28.1},
+    "hge_marl": {"win_pct": 89.27}
+  },
+  "hanabi4p": {
+    "liam": {"sp": 13.80, "xp": 12.36},
+    "mappo": {"sp": 12.77, "xp": 10.28},
+    "ippo_rnn": {"sp": 14.59, "xp": 12.63},
+    "hge_marl": {"sp": 17.42, "xp": 16.89}
+  },
+  "sts2_real_v2": {
+    "coma": {"score": 11.56, "clr": 0.0},
+    "liam": {"score": 46.84, "clr": 20.0},
+    "mappo": {"score": 48.73, "clr": 23.7},
+    "rippo": {"score": 49.03, "clr": 24.8},
+    "ippo": {"score": 49.65, "clr": 25.9},
+    "hge_nodual": {"score": 56.01, "clr": 44.9},
+    "hge_nobelief": {"score": 58.04, "clr": 43.9},
+    "hge_marl": {"score": 58.61, "clr": 46.5}
+  }
+}

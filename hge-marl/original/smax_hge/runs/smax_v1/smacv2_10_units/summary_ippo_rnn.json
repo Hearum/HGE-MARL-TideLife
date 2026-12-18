@@ -1,0 +1,221 @@
+[
+  {
+    "map": "smacv2_10_units",
+    "arm": "ippo_rnn",
+    "seed_idx": 0,
+    "final": {
+      "upd": 1000,
+      "steps_M": 8.19,
+      "win_pct": 28.32,
+      "ret": 1.026
+    },
+    "curve": [
+      {
+        "upd": 100,
+        "steps_M": 0.82,
+        "win_pct": 17.19,
+        "ret": 0.861
+      },
+      {
+        "upd": 200,
+        "steps_M": 1.64,
+        "win_pct": 29.49,
+        "ret": 1.014
+      },
+      {
+        "upd": 300,
+        "steps_M": 2.46,
+        "win_pct": 39.65,
+        "ret": 1.155
+      },
+      {
+        "upd": 400,
+        "steps_M": 3.28,
+        "win_pct": 38.87,
+        "ret": 1.153
+      },
+      {
+        "upd": 500,
+        "steps_M": 4.1,
+        "win_pct": 39.84,
+        "ret": 1.149
+      },
+      {
+        "upd": 600,
+        "steps_M": 4.92,
+        "win_pct": 36.33,
+        "ret": 1.105
+      },
+      {
+        "upd": 700,
+        "steps_M": 5.73,
+        "win_pct": 29.1,
+        "ret": 1.014
+      },
+      {
+        "upd": 800,
+        "steps_M": 6.55,
+        "win_pct": 33.79,
+        "ret": 1.098
+      },
+      {
+        "upd": 900,
+        "steps_M": 7.37,
+        "win_pct": 27.73,
+        "ret": 1.027
+      },
+      {
+        "upd": 1000,
+        "steps_M": 8.19,
+        "win_pct": 28.32,
+        "ret": 1.026
+      }
+    ]
+  },
+  {
+    "map": "smacv2_10_units",
+    "arm": "ippo_rnn",
+    "seed_idx": 1,
+    "final": {
+      "upd": 1000,
+      "steps_M": 8.19,
+      "win_pct": 41.02,
+      "ret": 1.214
+    },
+    "curve": [
+      {
+        "upd": 100,
+        "steps_M": 0.82,
+        "win_pct": 33.79,
+        "ret": 1.084
+      },
+      {
+        "upd": 200,
+        "steps_M": 1.64,
+        "win_pct": 29.49,
+        "ret": 0.993
+      },
+      {
+        "upd": 300,
+        "steps_M": 2.46,
+        "win_pct": 26.76,
+        "ret": 0.97
+      },
+      {
+        "upd": 400,
+        "steps_M": 3.28,
+        "win_pct": 34.38,
+        "ret": 1.085
+      },
+      {
+        "upd": 500,
+        "steps_M": 4.1,
+        "win_pct": 39.65,
+        "ret": 1.165
+      },
+      {
+        "upd": 600,
+        "steps_M": 4.92,
+        "win_pct": 39.84,
+        "ret": 1.162
+      },
+      {
+        "upd": 700,
+        "steps_M": 5.73,
+        "win_pct": 41.02,
+        "ret": 1.191
+      },
+      {
+        "upd": 800,
+        "steps_M": 6.55,
+        "win_pct": 48.24,
+        "ret": 1.289
+      },
+      {
+        "upd": 900,
+        "steps_M": 7.37,
+        "win_pct": 44.92,
+        "ret": 1.255
+      },
+      {
+        "upd": 1000,
+        "steps_M": 8.19,
+        "win_pct": 41.02,
+        "ret": 1.214
+      }
+    ]
+  },
+  {
+    "map": "smacv2_10_units",
+    "arm": "ippo_rnn",
+    "seed_idx": 2,
+    "final": {
+      "upd": 1000,
+      "steps_M": 8.19,
+      "win_pct": 14.84,
+      "ret": 0.6
+    },
+    "curve": [
+      {
+        "upd": 100,
+        "steps_M": 0.82,
+        "win_pct": 19.92,
+        "ret": 0.867
+      },
+      {
+        "upd": 200,
+        "steps_M": 1.64,
+        "win_pct": 14.45,
+        "ret": 0.664
+      },
+      {
+        "upd": 300,
+        "steps_M": 2.46,
+        "win_pct": 9.38,
+        "ret": 0.62
+      },
+      {
+        "upd": 400,
+        "steps_M": 3.28,
+        "win_pct": 17.77,
+        "ret": 0.612
+      },
+      {
+        "upd": 500,
+        "steps_M": 4.1,
+        "win_pct": 12.11,
+        "ret": 0.577
+      },
+      {
+        "upd": 600,
+        "steps_M": 4.92,
+        "win_pct": 14.84,
+        "ret": 0.612
+      },
+      {
+        "upd": 700,
+        "steps_M": 5.73,
+        "win_pct": 15.43,
+        "ret": 0.617
+      },
+      {
+        "upd": 800,
+        "steps_M": 6.55,
+        "win_pct": 17.58,
+        "ret": 0.612
+      },
+      {
+        "upd": 900,
+        "steps_M": 7.37,
+        "win_pct": 14.06,
+        "ret": 0.57
+      },
+      {
+        "upd": 1000,
+        "steps_M": 8.19,
+        "win_pct": 14.84,
+        "ret": 0.6
+      }
+    ]
+  }
+]

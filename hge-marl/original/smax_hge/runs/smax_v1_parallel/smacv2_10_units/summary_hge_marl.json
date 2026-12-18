@@ -1,0 +1,75 @@
+[
+  {
+    "map": "smacv2_10_units",
+    "arm": "hge_marl",
+    "seed_idx": 2,
+    "final": {
+      "upd": 1000,
+      "steps_M": 8.19,
+      "win_pct": 88.28,
+      "ret": 1.85
+    },
+    "curve": [
+      {
+        "upd": 100,
+        "steps_M": 0.82,
+        "win_pct": 54.49,
+        "ret": 1.381
+      },
+      {
+        "upd": 200,
+        "steps_M": 1.64,
+        "win_pct": 58.59,
+        "ret": 1.441
+      },
+      {
+        "upd": 300,
+        "steps_M": 2.46,
+        "win_pct": 65.62,
+        "ret": 1.553
+      },
+      {
+        "upd": 400,
+        "steps_M": 3.28,
+        "win_pct": 73.63,
+        "ret": 1.66
+      },
+      {
+        "upd": 500,
+        "steps_M": 4.1,
+        "win_pct": 78.71,
+        "ret": 1.721
+      },
+      {
+        "upd": 600,
+        "steps_M": 4.92,
+        "win_pct": 86.72,
+        "ret": 1.824
+      },
+      {
+        "upd": 700,
+        "steps_M": 5.73,
+        "win_pct": 86.91,
+        "ret": 1.83
+      },
+      {
+        "upd": 800,
+        "steps_M": 6.55,
+        "win_pct": 89.26,
+        "ret": 1.861
+      },
+      {
+        "upd": 900,
+        "steps_M": 7.37,
+        "win_pct": 87.89,
+        "ret": 1.841
+      },
+      {
+        "upd": 1000,
+        "steps_M": 8.19,
+        "win_pct": 88.28,
+        "ret": 1.85
+      }
+    ]
+  }
+]

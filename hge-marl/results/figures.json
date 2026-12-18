@@ -1,0 +1,26 @@
+{
+  "fig4_gameplay_smax.png": [
+    "520fe83c342ecd82921d453736cdedf48ea47ef3f7f39cc60034c3a18b83f7d7",
+    "520fe83c342ecd82921d453736cdedf48ea47ef3f7f39cc60034c3a18b83f7d7"
+  ],
+  "fig6_hanabi_and_ablation.png": [
+    "e5b6e17cbf3802be8056af8f79a692b27be7349d5cab042c8c98ee388abbd16e",
+    "e5b6e17cbf3802be8056af8f79a692b27be7349d5cab042c8c98ee388abbd16e"
+  ],
+  "fig1_overall_sota.png": [
+    "60926ca9350546692d60d683e46d8eab8ad13e21ed4a9d008ad55b9317432a96",
+    "60926ca9350546692d60d683e46d8eab8ad13e21ed4a9d008ad55b9317432a96"
+  ],
+  "fig3_algorithm_diagram.png": [
+    "4d11e4257aca568c4df3cc2f01edb2d5de475362ab1a0ca58f88f4850b47bb84",
+    "4d11e4257aca568c4df3cc2f01edb2d5de475362ab1a0ca58f88f4850b47bb84"
+  ],
+  "fig2_learning_curves.png": [
+    "8d57044dfd1e5991b02eff982f7cf96e53d8c28ab0205ea78e6a3e8e69664658",
+    "8d57044dfd1e5991b02eff982f7cf96e53d8c28ab0205ea78e6a3e8e69664658"
+  ],
+  "fig5_gameplay_sts2.png": [
+    "c76a2e7be113074e8d009db37d52e2ebcfeb439fca41c7fb19cdcee9fcfeb845",
+    "c76a2e7be113074e8d009db37d52e2ebcfeb439fca41c7fb19cdcee9fcfeb845"
+  ]
+}

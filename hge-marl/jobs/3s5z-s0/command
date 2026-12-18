@@ -1,0 +1,1 @@
+/home/shm/experiments/hge-marl-1216/jax-env/bin/python -Bu work/smax_hge/train_smax.py --map 3s5z_vs_3s6z --arm hge_marl --seeds 0 --n_env 64 --rollout_len 128 --updates 1000 --eval_every 100 --out /home/shm/experiments/hge-marl-1216/jobs/3s5z-s0 

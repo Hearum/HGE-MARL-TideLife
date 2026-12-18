@@ -1,0 +1,1 @@
+/home/shm/experiments/hge-marl-1216/jax-env/bin/python -Bu work/hanabi_hge/train_hanabi.py --arm hge_marl --seeds 1 --n_env 256 --rollout_len 128 --updates 1200 --eval_every 150 --out /home/shm/experiments/hge-marl-1216/jobs/hanabi-s1 

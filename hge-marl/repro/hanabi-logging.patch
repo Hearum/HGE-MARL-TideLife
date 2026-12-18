@@ -1,0 +1,12 @@
+--- a/work/hanabi_hge/train_hanabi.py
++++ b/work/hanabi_hge/train_hanabi.py
+@@ -306,7 +306,8 @@
+             step_keys = jax.random.split(ek, N_ENV)
+             nxt_obs_d, nxt_st, rew_d, done_d, _ = v_step(step_keys, st, unpack_acts(act))
+             done_env = done_d["__all__"]
+-            ep_score = jnp.where(done_env, jnp.where(nxt_st.bombed, 0.0, nxt_st.score.astype(jnp.float32)), 0.0)
++            # env.step auto-resets terminal states. Account for the last reward first.
++            ep_score = jnp.where(done_env & ~st.bombed, st.score.astype(jnp.float32) + rew_d[agents[0]], 0.0)
+ 
+             rst_keys = jax.random.split(rk, N_ENV)
+             rst_obs_d, rst_st = v_reset(rst_keys)

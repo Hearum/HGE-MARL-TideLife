@@ -1,0 +1,74 @@
+[
+  {
+    "task": "smacv2_10_units",
+    "arm": "hge_marl",
+    "seed_idx": 0,
+    "key": 55555,
+    "seats": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "n": 512,
+    "done": 512,
+    "metric": "win_pct",
+    "value": 92.1875,
+    "aux_mean": 1.897101640701294,
+    "playable_acc": null
+  },
+  {
+    "task": "smacv2_10_units",
+    "arm": "hge_marl",
+    "seed_idx": 1,
+    "key": 55556,
+    "seats": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "n": 512,
+    "done": 512,
+    "metric": "win_pct",
+    "value": 87.3046875,
+    "aux_mean": 1.8279588222503662,
+    "playable_acc": null
+  },
+  {
+    "task": "smacv2_10_units",
+    "arm": "hge_marl",
+    "seed_idx": 2,
+    "key": 55557,
+    "seats": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "n": 512,
+    "done": 512,
+    "metric": "win_pct",
+    "value": 88.28125,
+    "aux_mean": 1.8504819869995117,
+    "playable_acc": null
+  }
+]

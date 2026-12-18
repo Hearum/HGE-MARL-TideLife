@@ -1,0 +1,1 @@
+/usr/bin/python3 -Bu original/sts2_real/algos/train_real.py --arm hge_marl --seeds 2 --steps 350 --n_env 256 --threads 12 --out /home/shm/experiments/hge-marl-1216/jobs/legacy-s2 

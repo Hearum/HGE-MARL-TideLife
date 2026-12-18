@@ -1,0 +1,140 @@
+[
+  {
+    "arm": "rippo",
+    "seed_idx": 0,
+    "final": {
+      "step": 350,
+      "score": 49.63,
+      "clr": 27.0
+    },
+    "curve": [
+      {
+        "step": 50,
+        "score": 35.92,
+        "clr": 4.6
+      },
+      {
+        "step": 100,
+        "score": 40.9,
+        "clr": 10.9
+      },
+      {
+        "step": 150,
+        "score": 43.62,
+        "clr": 12.6
+      },
+      {
+        "step": 200,
+        "score": 44.81,
+        "clr": 16.2
+      },
+      {
+        "step": 250,
+        "score": 46.05,
+        "clr": 19.0
+      },
+      {
+        "step": 300,
+        "score": 47.48,
+        "clr": 23.4
+      },
+      {
+        "step": 350,
+        "score": 49.63,
+        "clr": 27.0
+      }
+    ]
+  },
+  {
+    "arm": "rippo",
+    "seed_idx": 1,
+    "final": {
+      "step": 350,
+      "score": 49.82,
+      "clr": 26.7
+    },
+    "curve": [
+      {
+        "step": 50,
+        "score": 37.96,
+        "clr": 6.5
+      },
+      {
+        "step": 100,
+        "score": 38.66,
+        "clr": 8.7
+      },
+      {
+        "step": 150,
+        "score": 44.51,
+        "clr": 15.6
+      },
+      {
+        "step": 200,
+        "score": 43.13,
+        "clr": 14.4
+      },
+      {
+        "step": 250,
+        "score": 44.84,
+        "clr": 15.8
+      },
+      {
+        "step": 300,
+        "score": 47.56,
+        "clr": 21.4
+      },
+      {
+        "step": 350,
+        "score": 49.82,
+        "clr": 26.7
+      }
+    ]
+  },
+  {
+    "arm": "rippo",
+    "seed_idx": 2,
+    "final": {
+      "step": 350,
+      "score": 47.65,
+      "clr": 20.8
+    },
+    "curve": [
+      {
+        "step": 50,
+        "score": 34.23,
+        "clr": 3.5
+      },
+      {
+        "step": 100,
+        "score": 38.31,
+        "clr": 7.8
+      },
+      {
+        "step": 150,
+        "score": 39.1,
+        "clr": 8.0
+      },
+      {
+        "step": 200,
+        "score": 42.02,
+        "clr": 13.1
+      },
+      {
+        "step": 250,
+        "score": 44.56,
+        "clr": 16.4
+      },
+      {
+        "step": 300,
+        "score": 46.0,
+        "clr": 18.6
+      },
+      {
+        "step": 350,
+        "score": 47.65,
+        "clr": 20.8
+      }
+    ]
+  }
+]
