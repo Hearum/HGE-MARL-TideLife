@@ -6,6 +6,7 @@
 
 ## 阅读入口
 
+- **[多游戏可视化回放观测站](visualization/README.md)**：统一展示 SMAX、Hanabi、StS2 和 TideLife，支持播放、逐帧和事件跳转。
 - **[课程项目完整报告](docs/RESEARCH_REPORT_ZH.md)**：Motivation、问题定义、总体框架、核心公式、实验设置、结果与总结。
 - **[课程答辩 PPT 大纲](docs/COURSE_PRESENTATION_OUTLINE_ZH.md)**：16 页正文，包含每页内容、公式、图表和讲述重点。
 - **[Benchmark 结果总表](docs/BENCHMARKS.md)**：主要方法、评价指标和提升幅度。
@@ -44,7 +45,28 @@ docs/
   BENCHMARKS.md
   VALIDATION.md
   ARTIFACTS.md
+
+visualization/
+  index.html      # 多游戏统一界面
+  app.mjs         # 真实回放与交互逻辑
+  style.css       # 响应式视觉样式
+  server.mjs      # 本地静态服务
 ```
+
+## 启动多游戏可视化
+
+```bash
+node visualization/server.mjs
+```
+
+浏览器打开 <http://127.0.0.1:8750/>。无需安装前端依赖。
+
+- **SMAX：**56 帧战场位置、血量、移动和攻击目标线，可点击单位检查状态；
+- **Hanabi：**60 回合提示、弃牌和出牌，动态烟花、令牌与可打性预测；
+- **StS2：**8 层、48 个事件，展示队伍状态、关键操作和遗物分配；
+- **TideLife：**嵌入完整生态模拟器，支持缩放、个体查看和族群选择。
+
+空格播放或暂停，左右方向键逐帧切换，时间轴支持拖动和 0.5×–4× 速度调节。
 
 ## 快速复核
 

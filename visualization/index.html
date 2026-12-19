@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b0e14">
+  <title>HGE Lab · 多智能体回放观测站</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="HGE Lab 首页">
+      <span class="brand-mark"><i></i><i></i><i></i></span>
+      <span>HGE<span>LAB</span></span>
+    </a>
+    <div class="project-name">MULTI-AGENT REPLAY OBSERVATORY <span>课程项目</span></div>
+    <div class="top-actions">
+      <span class="local-status"><i></i>本地真实回放</span>
+      <a class="report-link" href="/report" target="_blank" rel="noreferrer">项目报告 <span>↗</span></a>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="side-label">SCENARIOS <span>04</span></div>
+      <nav id="gameNav" aria-label="选择游戏场景">
+        <button class="game-link active" data-game="smax">
+          <span class="nav-icon">⌁</span><span><b>SMAX</b><small>多单位战术协作</small></span><em>01</em>
+        </button>
+        <button class="game-link" data-game="hanabi">
+          <span class="nav-icon">✦</span><span><b>Hanabi</b><small>隐藏信息协作</small></span><em>02</em>
+        </button>
+        <button class="game-link" data-game="sts2">
+          <span class="nav-icon">♜</span><span><b>StS2</b><small>长程团队爬塔</small></span><em>03</em>
+        </button>
+        <button class="game-link" data-game="tidelife">
+          <span class="nav-icon">◉</span><span><b>TideLife</b><small>开放生态模拟</small></span><em>04</em>
+        </button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="mini-label">REPLAY SOURCES</div>
+        <p>模型生成的真实实验记录<br>非预录视频 · 支持逐帧检查</p>
+        <div class="source-row"><span>SMAX</span><b>56 frames</b></div>
+        <div class="source-row"><span>Hanabi</span><b>60 turns</b></div>
+        <div class="source-row"><span>StS2</span><b>8 floors</b></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <section class="game-heading">
+        <div>
+          <div class="eyebrow" id="gameKicker">SCENARIO 01 / TACTICAL COORDINATION</div>
+          <h1 id="gameTitle">SMAX <span>3s5z vs 3s6z</span></h1>
+          <p id="gameDescription">观察 8 名友军如何在局部视野下移动、集火并击败 9 名敌军。</p>
+        </div>
+        <div class="outcome" id="outcome"><span>EPISODE RESULT</span><b>VICTORY</b><small>8v9 · HGE-MARL</small></div>
+      </section>
+
+      <section class="metrics" id="metrics" aria-label="当前回放指标"></section>
+
+      <section class="playback" id="playback" aria-label="回放控制">
+        <div class="control-buttons">
+          <button id="resetButton" class="icon-button" title="回到开头" aria-label="回到开头">↺</button>
+          <button id="prevButton" class="icon-button" title="上一步" aria-label="上一步">‹</button>
+          <button id="playButton" class="play-button" title="播放或暂停（空格）" aria-label="播放">▶</button>
+          <button id="nextButton" class="icon-button" title="下一步" aria-label="下一步">›</button>
+        </div>
+        <div class="timeline-control">
+          <div class="timeline-labels"><span id="progressLabel">FRAME 00 / 55</span><span id="timeLabel">T = 0</span></div>
+          <input id="timeline" type="range" min="0" max="55" value="0" step="1" aria-label="回放进度">
+        </div>
+        <label class="speed-control">SPEED
+          <select id="speedSelect" aria-label="播放速度">
+            <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+          </select>
+        </label>
+      </section>
+
+      <section class="embedded-notice" id="embeddedNotice" hidden>
+        <div><span class="pulse-dot"></span><b>交互式生态模拟器</b><span>内部提供播放、缩放、族群选择与个体查看</span></div>
+        <div><button id="reloadTideLife">重置视图</button><a href="/tidelife/" target="_blank">新标签打开 ↗</a></div>
+      </section>
+
+      <section class="workspace">
+        <article class="stage-panel">
+          <div class="panel-heading"><div><span class="live-dot"></span><b id="stageLabel">TACTICAL MAP</b></div><span id="stageMeta">32 × 32 · 点击单位查看状态</span></div>
+          <div class="stage" id="stage"><div class="loading"><i></i><span>正在载入真实回放…</span></div></div>
+        </article>
+        <aside class="inspector" id="inspector" aria-label="场景详细信息"></aside>
+      </section>
+
+      <footer class="dashboard-footer"><span>SPACE 播放 / 暂停　·　← → 逐帧切换</span><span>HGE-MARL × TIDELIFE</span></footer>
+    </main>
+  </div>
+  <script type="module" src="/app.mjs"></script>
+</body>
+</html>
