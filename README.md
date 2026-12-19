@@ -7,6 +7,7 @@
 ## 阅读入口
 
 - **[多游戏可视化回放观测站](visualization/README.md)**：统一展示 SMAX、Hanabi、StS2 和 TideLife，支持播放、逐帧和事件跳转。
+- **[完整原始实验结果](https://github.com/Hearum/HGE-MARL-TideLife/releases/tag/complete-experiments-20261219)**：HGE-MARL 与 TideLife 的完整日志、权重、数组、评测输出及 SHA-256 校验文件。
 - **[课程项目完整报告](docs/RESEARCH_REPORT_ZH.md)**：Motivation、问题定义、总体框架、核心公式、实验设置、结果与总结。
 - **[课程答辩 PPT 大纲](docs/COURSE_PRESENTATION_OUTLINE_ZH.md)**：16 页正文，包含每页内容、公式、图表和讲述重点。
 - **[Benchmark 结果总表](docs/BENCHMARKS.md)**：主要方法、评价指标和提升幅度。
