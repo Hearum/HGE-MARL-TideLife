@@ -1,0 +1,98 @@
+\documentclass{article}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage[accepted]{icml2024}
+\usepackage{amsmath,amssymb}
+\usepackage{balance}
+\usepackage{fontspec}
+\setmainfont{texgyretermes-regular.otf}[BoldFont=texgyretermes-bold.otf,ItalicFont=texgyretermes-italic.otf,BoldItalicFont=texgyretermes-bolditalic.otf]
+\icmltitlerunning{Risk-Aware Opponent Shaping}
+\icmlkeywords{multi-agent reinforcement learning, opponent shaping, cooperation, robustness}
+\hypersetup{pdftitle={Risk-Aware Opponent Shaping: Balancing Cooperation and Exploitability in Multi-Agent Reinforcement Learning},pdfauthor={Ziwei Yuan (2026310771); Huanming Shen (2026310747)},pdfsubject={Course project proposal}}
+
+\begin{document}
+\raggedbottom
+\twocolumn[
+\icmltitle{\texorpdfstring{Risk-Aware Opponent Shaping: Balancing Cooperation and\\
+Exploitability in Multi-Agent Reinforcement Learning}{Risk-Aware Opponent Shaping: Balancing Cooperation and Exploitability in Multi-Agent Reinforcement Learning}}
+\begin{icmlauthorlist}
+\icmlauthor{Ziwei Yuan\ (2026310771)}{}
+\icmlauthor{Huanming Shen\ (2026310747)}{}
+\end{icmlauthorlist}
+\begin{center}\small Course Project Proposal\end{center}
+\vskip 0.15in
+]
+
+\begin{abstract}
+Opponent shaping can promote cooperation among self-interested reinforcement learning agents, yet cooperative policies may remain vulnerable to selfish opponents. This project investigates Risk-Aware Opponent Shaping, a constrained extension of Proximal Advantage Alignment that considers individual returns against a diverse reference opponent pool. We plan to develop a simple projected policy update, analyze its local properties, and evaluate the trade-off between cooperation and cross-opponent robustness in multi-agent social dilemmas. The objective is to identify when risk constraints preserve cooperative behavior and when they hinder its emergence.
+\end{abstract}
+
+\section{Background and Research Objective}
+
+In general-sum multi-agent reinforcement learning, agents optimize their own rewards while interacting with others whose interests may differ. Individually beneficial actions can undermine collective outcomes, making cooperation difficult to establish and maintain. Opponent shaping addresses this problem by considering how an agent influences the behavior and learning of other agents.
+
+Advantage Alignment offers an efficient approach to opponent shaping \citep{duque2025}. However, its experiments also suggest that strongly cooperative strategies can become vulnerable to greedy opponents. This motivates the central question of our project: can an agent retain the cooperative benefits of opponent shaping while limiting the risk of poor individual returns against different opponents?
+
+We will examine how alignment strength affects cooperation and robustness, whether a risk-constrained update improves their trade-off, and what local theoretical properties can support this update. Our goal is a simple, interpretable modification to an existing algorithm that is feasible for a two-person course project.
+
+\section{Most Relevant Literature}
+
+\paragraph{Advantage Alignment Algorithms.}
+\citet{duque2025} introduce a family of opponent-shaping algorithms that align interacting agents' advantages to encourage mutually beneficial behavior. Their Proximal Advantage Alignment (PAA) variant provides a scalable policy-optimization approach. This work supplies our main algorithmic foundation and reproduction target. We will investigate whether adding an explicit cross-opponent risk constraint offers benefits beyond selecting a fixed alignment strength.
+
+\paragraph{Conflict-Aware Gradient Adjustment.}
+\citet{kim2025} propose FCGrad to balance individual and collective objectives in mixed-motive games. Their method adjusts policy gradients when these objectives conflict, aiming to promote cooperation while preserving fairness in individual rewards. This work motivates addressing conflicting objectives through gradient adjustment. Our proposed constraint instead focuses on individual performance across a reference opponent pool, complementing the individual--collective perspective.
+
+\paragraph{Rational Policy Gradient.}
+\citet{lauffer2025} study robust and diverse multi-agent learning through rationality-preserving adversarial optimization. They use opponent shaping to seek challenging interactions while avoiding irrational self-sabotage. This work motivates evaluating robustness against strategically meaningful and diverse opponents. Our project will pursue a smaller modification to PAA rather than reproducing their full adversarial training framework.
+
+\newpage
+\section{Preliminary Research Plan}
+
+\subsection{Risk-Aware Policy Update}
+
+We consider a two-player general-sum Markov game. Let $J_k(\theta)$ denote an agent's expected discounted return against reference opponent $\pi_{-i}^{(k)}$. We will construct a pool of $K$ cooperative, selfish, and historical opponents, frozen during each update, and use a soft-minimum return objective:
+\begin{equation}
+R_\tau(\theta)=-\tau\log\left(\frac{1}{K}\sum_{k=1}^{K}e^{-J_k(\theta)/\tau}\right),
+\label{eq:risk}
+\end{equation}
+where $\tau>0$ controls sensitivity to low-return interactions. As $\tau$ approaches zero, this objective approaches the minimum reference return. It is a finite-pool robustness proxy, rather than exact game-theoretic exploitability.
+
+Let $d^0=\eta g^{\mathrm{PAA}}$ be a proposed PAA update and $h=\nabla_\theta R_\tau$ the robustness gradient. We will study
+\begin{equation}
+\begin{aligned}
+d^\star=\arg\min_d\;&\tfrac12\|d-d^0\|_2^2\\
+\text{subject to }&h^\top d\geq-\epsilon,
+\end{aligned}
+\label{eq:projection}
+\end{equation}
+where $\epsilon\geq0$ is the permitted first-order decrease in the robustness objective. For $h\neq0$, the solution is
+\begin{equation}
+d^\star=d^0+\frac{[-\epsilon-h^\top d^0]_+}{\|h\|_2^2}h,
+\label{eq:solution}
+\end{equation}
+with $[x]_+=\max(x,0)$; for $h=0$, we keep $d^0$. Applying $\theta\leftarrow\theta+d^\star$ preserves feasible PAA updates and minimally modifies conflicting updates. Returns and gradients will be estimated from reference-opponent rollouts.
+
+\subsection{Theoretical Analysis}
+
+We will derive the projection rule and analyze the local change in $R_\tau$ under smoothness assumptions. With an exact gradient, Eq.~\eqref{eq:projection} limits its first-order decrease; finite steps introduce a second-order error. We will also examine the effects of gradient estimation error. This analysis concerns a fixed reference pool and does not establish global convergence or protection against arbitrary unseen opponents.
+
+\balance
+\subsection{Experiments and Evaluation}
+
+\paragraph{Environments and comparisons.}
+We will begin with the Iterated Prisoner's Dilemma and Coin Game, using the authors' Advantage Alignment code as a reference. Commons Harvest Open will be an optional extension if time and compute permit. Baselines will include independent policy-gradient learning, original Advantage Alignment, PAA with different fixed alignment coefficients, and a simple adaptive-coefficient baseline. FCGrad will be considered if its implementation is compatible.
+
+\paragraph{Metrics and ablations.}
+We will measure self-play social welfare, mutual cooperation in the Prisoner's Dilemma, individual cross-play returns, and minimum return across an evaluation pool. Held-out opponents will be separated from training reference policies, and results will be reported across random seeds. We will vary the risk budget $\epsilon$, temperature $\tau$, and reference-pool diversity, and compare against an update without the risk constraint. Evaluation will account for additional rollouts through environment-interaction counts and wall-clock time.
+
+\paragraph{Expected outcomes and risks.}
+We hypothesize that risk-aware updates can retain cooperative benefits while improving low-return cross-play outcomes. Success requires a better cooperation--robustness trade-off at comparable sampling cost. A strict constraint may prevent temporary sacrifices needed for reciprocity, while a narrow opponent pool may provide misleading protection. We will report these failure cases, including gains that do not transfer to held-out opponents.
+
+\section{Schedule and Deliverables}
+
+Weeks 1--2 will cover literature review, baseline reproduction, and cross-play evaluation. Weeks 3--4 will cover the projected update and local analysis; weeks 5--6, comparisons and ablations; and weeks 7--8, analysis, the presentation, and the six-page final paper due December 31. Both members will share implementation, evaluation, and writing. Deliverables are reproducible code, cooperation--robustness curves, theoretical analysis, and the final report.
+
+\bibliography{references}
+\bibliographystyle{icml2024}
+\end{document}
