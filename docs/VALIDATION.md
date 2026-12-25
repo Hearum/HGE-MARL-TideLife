@@ -27,7 +27,7 @@ Command:
 node --test tidelife/tests/*.test.mjs
 ```
 
-Result: **18/18 tests passed** in the full isolated export, including conservation checks, paired-world controls, action validity, exported-policy replay, and source/coverage checks. The tracked-files-only fresh-clone simulation passed **7/7 ecology engine tests**; the remaining replay tests require the excluded serialized policies and are therefore full-artifact checks.
+Result: **18/18 tests passed** in the full isolated export, including conservation checks, paired-world controls, action validity, exported-policy replay, and source/coverage checks. The repository now includes the inference policies in `tidelife/results/six/actors.json` and `tidelife/results/reef/actors.json`. All **18/18 tests** also passed using only the tracked files, without the training archives.
 
 ## TideLife PyTorch tests
 

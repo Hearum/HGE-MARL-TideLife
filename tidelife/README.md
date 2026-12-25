@@ -1,8 +1,18 @@
 # 潮生 TideLife · 一个可以做对照实验的人工生态
 
-[观测站](http://127.0.0.1:8741/)　·　[离线版](TideLife.html)　·　[主实验逐世界数据](results/worlds.csv)　·　[五族明细](results/clans.csv)　·　[单族干预](results/focal.csv)
+[下载离线观测站](https://github.com/Hearum/HGE-MARL-TideLife/raw/refs/heads/main/tidelife/TideLife.html)　·　[本地启动方法](#运行与复核)　·　[主实验逐世界数据](results/worlds.csv)　·　[五族明细](results/clans.csv)　·　[单族干预](results/focal.csv)
 
 **研究问题**　当每个个体自己承担代价，保护同伴是否能让自己活得更久？同一套互助行为，能否让整个族群在陌生伙伴、竞争者和搭便车者之间长期延续？
+
+## 选择实验
+
+| 想观察什么 | 在观测站中操作 | 数据与方法 |
+|---|---|---|
+| 互助代价和族群延续 | 「新建世界」选择「五族共栖」，在「五族实验」比较水域和旱季 | [主实验](#主实验与结果) · [单族干预](results/focal.csv) |
+| 神经策略与五种固定规则共处 | 「新建世界」选择「六族 · 单目标」，在「单目标」查看对照 | [六族实验](SIX.md) · [逐世界数据](results/six/worlds.csv) |
+| 多个同伴同时求助时如何选择 | 使用默认的「六族 · 多人选目标」，在「Ours 对照」分别查看开放生态和固定小队 | [HGE 实验](HGE.md) · [开放生态数据](results/reef/worlds.csv) |
+
+下载 [TideLife.html](TideLife.html) 后双击即可离线使用。观测页面运行当前种子的模拟，对照页读取保存的实验结果。重建观测站可在本目录运行 `python3 -B offline.py`。仓库已包含六族和多人选目标回放需要的两份推理权重。
 
 ## HGE-MARL 局部观测和动态合作
 
@@ -134,7 +144,7 @@ node server.mjs
 node --test tests/*.test.mjs
 ~~~
 
-服务只绑定 127.0.0.1，默认端口 8741。当前 Mac 登录会话用 launchctl 提交，停止命令为 launchctl remove local.hming.tidelife 。没有安装开机启动项。
+服务只绑定 127.0.0.1，默认端口 8741。启动后打开 <http://127.0.0.1:8741/>，按 Ctrl+C 停止服务。
 
 完整复跑建议在 CPU 服务器的独立项目目录执行。以下命令假设当前目录包含本项目源码，批量结果写入 runs 和 results。最后一步生成可离线打开的 HTML。
 
